@@ -18,17 +18,12 @@
   </style>
 </head>
 <body>
-
   <h2>My To-Do List</h2>
-  
   <input type="text" id="taskInput" placeholder="Enter a task" />
   <button onclick="addTask()">Add</button>
-
   <ul id="taskList"></ul>
-
   <script>
     let tasks = [];
-
     function addTask() {
       const input = document.getElementById('taskInput');
       const task = input.value.trim();
@@ -38,12 +33,9 @@
         renderTasks();
       }
     }
-
     function renderTasks() {
       const list = document.getElementById('taskList');
       list.innerHTML = '';
-
-      // Use map() to dynamically render the list
       tasks.map((task, index) => {
         const li = document.createElement('li');
         li.textContent = task;
@@ -51,6 +43,5 @@
       });
     }
   </script>
-
 </body>
 </html>
